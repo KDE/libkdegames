@@ -123,7 +123,6 @@ target_link_libraries(KDEGames
     PRIVATE
         ${KGAUDIO_LINKLIBS}
         KF6::NewStuffWidgets
-        KF6::IconThemes
         KF6::I18n
         KF6::XmlGui
         KF6::GuiAddons

@@ -71,7 +71,6 @@ target_link_libraries(KDEGamesPrivate
         KF6::I18n
         KF6::Archive
         KF6::CoreAddons
-        KF6::XmlGui
 )
 
 target_include_directories(KDEGamesPrivate

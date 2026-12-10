@@ -80,7 +80,6 @@ find_package(KF6 ${KF_MIN_VERSION} REQUIRED COMPONENTS
     ConfigWidgets
     DNSSD
     GuiAddons
-    IconThemes
     I18n
     NewStuff
     XmlGui
