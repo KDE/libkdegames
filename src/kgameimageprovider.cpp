@@ -12,8 +12,12 @@
 #include <QGuiApplication>
 #include <QPainter>
 
+// All requests share one QSvgRenderer, which is not thread-safe. With
+// ForceAsynchronousImageLoading, Qt Quick runs every request, including
+// those of synchronous Images, on the engine's single image loading thread,
+// so requestImage() is never called concurrently.
 KGameImageProvider::KGameImageProvider(KGameThemeProvider *prov)
-    : QQuickImageProvider(Image)
+    : QQuickImageProvider(Image, ForceAsynchronousImageLoading)
     , m_provider(prov)
 {
     reloadRenderer();
