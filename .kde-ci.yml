@@ -12,7 +12,6 @@ Dependencies:
     'frameworks/kconfigwidgets': '@latest-kf6'
     'frameworks/kdnssd': '@latest-kf6'
     'frameworks/kguiaddons': '@latest-kf6'
-    'frameworks/kiconthemes': '@latest-kf6'
     'frameworks/ki18n': '@latest-kf6'
     'frameworks/knewstuff': '@latest-kf6'
     'frameworks/kxmlgui': '@latest-kf6'
